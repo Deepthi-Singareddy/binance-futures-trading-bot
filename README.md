@@ -113,3 +113,6 @@ https://github.com/Deepthi-Singareddy
 📄 License
 
 This project is for educational and assessment purposes only.
+
+This project is ready for evaluation. Binance API authentication depends on user-provided API keys.
+
